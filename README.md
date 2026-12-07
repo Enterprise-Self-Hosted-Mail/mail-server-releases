@@ -18,6 +18,8 @@ The release workflow is configured for Linux x86_64 and ARM64. Each encrypted ar
 
 ## Documentation
 
+The operator MCP and Skill are distributed separately at [romimail-ops](https://github.com/Enterprise-Self-Hosted-Mail/romimail-ops). Install with `npm install -g romimail-ops`, then run `romimail-ops setup --server HTTPS_ORIGIN` to configure Codex and install the Skill. Only the operator client is public; private server source and deployment data are excluded.
+
 | English | 简体中文 |
 | --- | --- |
 | [Deployment](docs/DEPLOYMENT.md) | [部署](docs/DEPLOYMENT.zh-CN.md) |

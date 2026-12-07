@@ -18,6 +18,8 @@ RomiMail 是自托管邮件服务器，提供网页管理控制台和独立邮�
 
 ## 文档
 
+运维 MCP 与 Skill 单独发布到 [romimail-ops 公开仓库](https://github.com/Enterprise-Self-Hosted-Mail/romimail-ops)。使用 `npm install -g romimail-ops` 安装，再运行 `romimail-ops setup --server HTTPS_ORIGIN` 配置 Codex 并安装 Skill。公开内容仅包含客户端，不包含私有服务源码或部署数据。
+
 | English | 简体中文 |
 | --- | --- |
 | [Deployment](docs/DEPLOYMENT.md) | [部署](docs/DEPLOYMENT.zh-CN.md) |
