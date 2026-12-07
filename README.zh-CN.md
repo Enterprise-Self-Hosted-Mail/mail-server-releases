@@ -8,6 +8,8 @@ RomiMail 是自托管邮件服务器，提供网页管理控制台和独立邮�
 
 从 [RomiMail Releases](https://github.com/Enterprise-Self-Hosted-Mail/mail-server-releases/releases) 获取正式发布的二进制。只有完成发布的版本才可下载。运行包不包含客户数据库、邮件、凭据或签发私钥。
 
+当前可下载 [Linux x64 预发布安装器 `installer-v0.0.1-a08c411`](https://github.com/Enterprise-Self-Hosted-Mail/mail-server-releases/releases/tag/installer-v0.0.1-a08c411)，同时提供 SHA-256 校验文件。该版本是等待在目标机器配置的分发包。已上传内容及 npm 发布者邮箱等平台元数据的区别，见[发行内容与数据边界](docs/RELEASE-CONTENTS.md)。
+
 正常运行需要签发者提供的许可证，配置后的授权文件位于数据目录的 `license/romimail-license.yaml`。客户不需要签发私钥。
 
 ## 安装

@@ -2,6 +2,8 @@
 
 安装和启动均由 Rust 程序完成，不依赖 Python。发行归档包含内嵌服务程序和控制台资源的 romimail-installer。先通过可信发布渠道的摘要校验整个安装器，再以 root 运行进入分步向导；--help 查看全部选项，--yes 使用非交互参数。
 
+已上传的 [Linux x64 安装器及校验文件](https://github.com/Enterprise-Self-Hosted-Mail/mail-server-releases/releases/tag/installer-v0.0.1-a08c411) 未携带现成部署目录或客户业务数据。下载两个附件后使用 `sha256sum -c romimail-installer-linux-x64.sha256` 校验，再设置可执行权限并启动。具体版本、包内清单及公开发布者元数据见[发行内容与数据边界](RELEASE-CONTENTS.md)。
+
 向导填写程序目录、数据目录和非 root 服务用户；支持已有用户或创建专用系统用户。程序目录默认 /opt/romimail，运行数据默认保存到其中的 .data/。程序和 systemd 单元归 root 管理，数据归服务用户。安装前配置 DNS、TLS、反向代理及防火墙；HTTP 监听用于反向代理，向导默认协议绑定 0.0.0.0，直接启动程序的缺省绑定仍为回环地址。
 
 部署模式、数据库和协调器分别选择：--deployment single|cluster、--storage rocks|postgres、--coordinator disabled|redis。单节点默认 RocksDB，使用 storage/rocks，不询问数据库用户名或密码。单节点选择 PostgreSQL 时填写主机、数据库、用户和 --postgres-password-file，协调器默认关闭，不要求 Redis。集群要求 PostgreSQL 及共享协调器，当前构建支持 Redis，此时还需 --redis-url-file。单节点也可主动选择 Redis。安装器使用已有外部数据库，创建首节点，不提供加入已有集群的向导。

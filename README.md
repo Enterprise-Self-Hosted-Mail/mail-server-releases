@@ -8,6 +8,8 @@ RomiMail is a self-hosted mail server with a web administration console and a se
 
 Get published binaries from [RomiMail Releases](https://github.com/Enterprise-Self-Hosted-Mail/mail-server-releases/releases). A download is available only after a release has been published. Runtime packages do not contain customer databases, mail, credentials or signing keys.
 
+The [Linux x64 installer prerelease `installer-v0.0.1-a08c411`](https://github.com/Enterprise-Self-Hosted-Mail/mail-server-releases/releases/tag/installer-v0.0.1-a08c411) and its SHA-256 file are available. It is a distribution awaiting configuration on the destination machine. See [release contents and data boundary](docs/RELEASE-CONTENTS.md) for the audited payload and the separate disclosure of public npm publisher metadata, including account email.
+
 An owner-issued license is required for normal operation. Its configured authorization file is stored at `<data-dir>/license/romimail-license.yaml`. Customers never need the issuer's private keys.
 
 ## Installation
