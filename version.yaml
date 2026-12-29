@@ -1,0 +1,14 @@
+product: RomiMail
+version: 0.0.1
+sourceCommit: 0b1884e3c8da3b4e4c4e64333ccb5852b6942bef
+assets:
+  romimail-0.0.1-aarch64-unknown-linux-gnu-age: ee255ad606e97f0594596e5501d71ff9b76495cc944343806c5d87f294c0f3b9
+  romimail-0.0.1-aarch64-unknown-linux-gnu-enterprise.gz.age: 55d71e380da75fad26d4544b60c012c5747820e7247b346d59d43c9a52eca79f
+  romimail-0.0.1-aarch64-unknown-linux-gnu-installer: b7f1e88cc4f2137d70147974823bb28189026cfd274a5b6aa0ae4badd63588f1
+  romimail-0.0.1-aarch64-unknown-linux-gnu-standard.gz.age: 16b12050fce9693dfacb0553136f169e0a7e33a0554b54592372f5f3eeeb2d7b
+  romimail-0.0.1-aarch64-unknown-linux-gnu-web.tar.gz.age: 5cfb370a0008ee242e8051056d6128882e53d7ad3c1467f9b5a9c459746079a8
+  romimail-0.0.1-x86_64-unknown-linux-gnu-age: 6816a9f19ce6d07702240feee1aa18c5362b5dd05224f8b21d9dfcfb90ffbf02
+  romimail-0.0.1-x86_64-unknown-linux-gnu-enterprise.gz.age: c2688d1ed14338c81b22d5b1c05c5987a7008518fa3f90b550f4bf38a1f2dfe7
+  romimail-0.0.1-x86_64-unknown-linux-gnu-installer: c7aa580ef8a7e478635de8ef8c3cc7a50133d42a5358d8abf929c5ceafd47846
+  romimail-0.0.1-x86_64-unknown-linux-gnu-standard.gz.age: 96021000b1624aac924f036d71997fb6a12aa1ad6e871aa989a87edcf87fed73
+  romimail-0.0.1-x86_64-unknown-linux-gnu-web.tar.gz.age: def4e92060cd3dd616681f11a122b7d33e12bd808f9f49e33d1fbbacc7a6d322
